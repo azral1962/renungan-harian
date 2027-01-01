@@ -1,2 +1,6 @@
 # Compiled outputs
 *.pdf
+
+# Quarto artifacts
+/.quarto/
+*_files/

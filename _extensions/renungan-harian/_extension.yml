@@ -1,0 +1,19 @@
+title: Renungan Harian
+author: azral1962
+version: 0.1.0
+quarto-required: ">=1.4.0"
+contributes:
+  formats:
+    typst:
+      template-partials:
+        - typst-template.typ
+        - typst-show.typ
+      lang: id
+      date-format: "dddd, D MMMM YYYY"
+      papersize: a5
+      margin:
+        top: 1.6cm
+        bottom: 1.6cm
+        left: 1.6cm
+        right: 1.6cm
+      fontsize: 10pt
